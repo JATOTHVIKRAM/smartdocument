@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+bcrypt
+jwt
+pymongo
+python-dotenv
+pymupdf
+python-docx
+numpy
+faiss-cpu
+sentence-transformers
+google
